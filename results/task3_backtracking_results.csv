@@ -1,0 +1,13 @@
+vertices,graph_type,method,cycle_found,nodes_explored,pruned_states,limit_reached,mean_runtime_ms
+8,hamiltonian,naive,True,8,0,False,0.009933333785738796
+8,hamiltonian,pruned,True,8,0,False,0.0758333335397765
+8,articulation_no_cycle,naive,False,80,0,False,0.05933333401723454
+8,articulation_no_cycle,pruned,False,0,1,False,0.018666666922702763
+10,hamiltonian,naive,True,10,0,False,0.006900000395641352
+10,hamiltonian,pruned,True,11,2,False,0.08319999930487636
+10,articulation_no_cycle,naive,False,390,0,False,0.16013333273197836
+10,articulation_no_cycle,pruned,False,0,1,False,0.017666666584167007
+12,hamiltonian,naive,True,12,0,False,0.04023333409956346
+12,hamiltonian,pruned,True,12,0,False,0.11449999995723677
+12,articulation_no_cycle,naive,False,2282,0,False,0.9304333325417247
+12,articulation_no_cycle,pruned,False,0,1,False,0.018433333025313914
